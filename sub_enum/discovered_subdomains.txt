@@ -1,0 +1,14 @@
+http://admin.nmap.org
+http://blog.nmap.org
+http://www.nmap.org
+http://mail.nmap.org
+http://api.nmap.org
+http://dev.nmap.org
+http://www.example.com
+http://www.example.com
+http://dev.nmap.org
+http://www.nmap.org
+http://mail.nmap.org
+http://admin.nmap.org
+http://api.nmap.org
+http://blog.nmap.org
